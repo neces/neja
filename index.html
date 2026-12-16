@@ -1,13 +1,340 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>neja česnik | web software engineer</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neja</title>
+<meta name="description" content="Neja Cesnik, a product software engineer in Edinburgh. Work, freelance, side projects and travel, told through five cat-eye nails.">
+<meta property="og:title" content="Neja Cesnik · neja.si">
+<meta property="og:description" content="Product software engineer, Edinburgh-based and curiosity-led. Move the magnet, open a chapter.">
+<meta property="og:image" content="https://neja.si/og-image.png">
+<meta property="og:url" content="https://neja.si">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3a1430">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2366023C'/%3E%3Cpath d='M32 10C34 26 38 30 54 32C38 34 34 38 32 54C30 38 26 34 10 32C26 30 30 26 32 10Z' fill='%23BBBE0D'/%3E%3C/svg%3E">
+<meta name="claude:search" content="A personal website for a software engineer, built as a card of five cat-eye nails. The cursor acts as a magnet that moves the shimmer across each nail, and tapping a nail opens a paper card about work, freelance, projects, travel and contact. Periwinkle, chartreuse, tyrian purple, butter cream and espresso on a warm blurred gradient, in script and serif type.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Pinyon+Script&display=swap">
+<style>
+:root{color-scheme:dark;--peri:#8F97D6;--char:#BBBE0D;--tyr:#66023C;--butter:#F1E6C8;--esp:#3C2A21;--paper:#f6efdf;--ink:#2a1f1a;--soft:#5a4a40;--light:#f7f0e4;--silver:#c9ccd8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+html{background:#2a1d18}
+body{margin:0;color:var(--light);font:19px/1.5 'Cormorant Garamond',Georgia,serif;overflow-x:clip;min-height:100vh}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 50% 30% at 12% 6%,rgba(143,151,214,.35),transparent 65%),radial-gradient(ellipse 40% 30% at 92% 30%,rgba(150,12,92,.5),transparent 62%),radial-gradient(ellipse 70% 35% at 30% 100%,rgba(102,2,60,.75),transparent 70%),linear-gradient(170deg,#2b1c25 0%,#3a1430 40%,#2a1d18 100%)}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");z-index:0}
+a{color:inherit;text-underline-offset:5px}
+:focus-visible{outline:2px solid var(--char);outline-offset:4px}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:44px 20px 56px}
+.lab{font-size:13px;letter-spacing:.24em;text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 32px}
+header .eyebrow{color:#e9ec7a}
+h1{margin:0;font:400 clamp(84px,14vw,150px)/1 'Pinyon Script',cursive;color:var(--light);text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.sub{margin:4px 0 0;font-style:italic;font-size:21px;color:#e8dccb;letter-spacing:.03em}
+.hello{background:none;border:0;padding:0;cursor:pointer;transform:rotate(-3deg);transition:transform .3s;filter:drop-shadow(3px 5px 6px rgba(0,0,0,.4))}
+.hello span{position:relative;display:inline-flex;align-items:center;gap:5px;min-height:52px;padding:0 18px 0 38px;background:var(--butter);color:var(--ink);font:italic 500 22px/1 'Cormorant Garamond',serif;clip-path:polygon(18px 0,100% 0,100% 100%,18px 100%,0 50%)}
+.hello span::before{content:"";position:absolute;left:16px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:#3a1430;box-shadow:inset 0 1px 2px rgba(0,0,0,.6)}
+.hello span::after{content:"✦";font-style:normal;font-size:17px;color:var(--char);text-shadow:0 0 1px rgba(60,42,33,.45)}
+.avail{display:inline-flex;align-items:center;gap:8px;margin-top:14px;min-height:44px;padding:0;background:none;border:0;color:#e9ec7a;font:italic 19px/1 'Cormorant Garamond',serif;cursor:pointer;text-decoration:underline;text-decoration-color:rgba(233,236,122,.4);text-underline-offset:6px}
+.avail:hover{text-decoration-color:currentColor}
+.hello:hover{transform:rotate(0) translateY(-2px)}
+.hello:focus-visible{outline:2px solid var(--char);outline-offset:6px}
+</style>
+<header>
+  <div>
+    <p class="lab eyebrow" style="margin:0">Edinburgh-based, curiosity-led</p>
+    <h1>Neja</h1>
+    <p class="sub">product software engineer · building the things I wish existed · travelling for curiosity</p>
+    <button class="avail" type="button" data-go="2">✦ Available for freelance projects</button>
+  </div>
+  <button class="hello" type="button" data-go="5"><span>Say hiya</span></button>
+</header>
+
+<style>
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;align-items:start;margin-top:36px}
+@media(max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}.how{order:2}}
+.note{background:var(--paper);color:var(--ink);padding:26px 28px;box-shadow:3px 8px 18px rgba(0,0,0,.4);position:relative}
+.note::after{content:"";position:absolute;inset:8px;border:1px solid #d9b860;opacity:.55;pointer-events:none}
+.how{transform:rotate(-1.4deg)}
+.how p{margin:0 0 12px}
+.how .lab{color:var(--soft);font-size:12px}
+.how .hint{font-style:italic;color:var(--soft);font-size:17px;margin:0}
+
+.card{position:relative;background:var(--paper);color:var(--ink);padding:26px 28px 22px;transform:rotate(.6deg);filter:drop-shadow(4px 10px 16px rgba(0,0,0,.45));
+  -webkit-mask:radial-gradient(circle 9px at 50% 0,#0000 98%,#000) 50% 0/26px 100% repeat-x;mask:radial-gradient(circle 9px at 50% 0,#0000 98%,#000) 50% 0/26px 100% repeat-x}
+.card .top,.card .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;color:var(--soft);font-size:12px;letter-spacing:.22em;text-transform:uppercase;padding-top:10px}
+.card .bot{text-transform:none;letter-spacing:.02em;font-style:italic;font-size:16px;padding-top:4px;border-top:1px dashed #b8a993;margin-top:6px}
+
+.nails{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,2.2vw,22px);padding:34px clamp(0px,2vw,24px) 6px;align-items:end}
+.slot{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.nail{--w:min(100%,96px);width:var(--w);aspect-ratio:.62;position:relative;border:0;padding:0;cursor:pointer;background:none;
+  border-radius:50% 50% 44% 44%/64% 64% 36% 36%;overflow:hidden;transform:rotate(var(--r)) translateY(var(--y,0));transition:transform .35s cubic-bezier(.3,1.4,.5,1);
+  box-shadow:inset 0 -8px 14px rgba(0,0,0,.28),inset 0 6px 10px rgba(255,255,255,.12),0 10px 14px rgba(42,31,26,.35)}
+.nail:hover{--y:-5px}
+.nail[aria-selected=true]{--y:-14px}
+.nail span{position:absolute;inset:0;pointer-events:none}
+.polish{background:radial-gradient(ellipse 70% 60% at 50% 45%,var(--c),var(--deep) 100%)}
+.fleck{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 11 -6.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");opacity:.18;mix-blend-mode:screen}
+.nail .eye{inset:-22%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='70'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.6' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 9 -4.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"),linear-gradient(var(--shine),var(--shine));
+  -webkit-mask-image:linear-gradient(var(--a,30deg),#0000 calc(var(--p,60%) - var(--bw,20%)),#000 var(--p,60%),#0000 calc(var(--p,60%) + var(--bw,20%)));mask-image:linear-gradient(var(--a,30deg),#0000 calc(var(--p,60%) - var(--bw,20%)),#000 var(--p,60%),#0000 calc(var(--p,60%) + var(--bw,20%)));opacity:var(--o,.6);mix-blend-mode:screen}
+.nail .core{inset:-22%;background:linear-gradient(var(--a,30deg),#0000 calc(var(--p,60%) - 3%),rgba(255,255,255,.85) var(--p,60%),#0000 calc(var(--p,60%) + 3%));opacity:calc(var(--o,.6) * .7);mix-blend-mode:screen;filter:blur(1.5px)}
+.gloss{background:radial-gradient(ellipse 22% 30% at 30% 22%,rgba(255,255,255,.55),transparent 70%)}
+.charm{display:grid;place-items:center;opacity:0;transform:scale(.4);transition:.35s}
+.charm svg{width:38%;margin-top:95%;filter:drop-shadow(0 2px 2px rgba(0,0,0,.4))}
+.nail[aria-selected=true] .charm{opacity:1;transform:none}
+.tag{display:flex;flex-direction:column;gap:2px;line-height:1.15}
+.tag .no{font-size:12px;letter-spacing:.22em;color:var(--soft);font-style:italic}
+.tag b{font-weight:600;font-size:clamp(14px,2.2vw,19px)}
+.tag i{font-size:clamp(13px,1.9vw,16px);color:var(--soft)}
+.picked{display:none;margin:4px 0 0;text-align:center;font-style:italic;color:var(--soft);font-size:17px}
+.picked b{font-style:normal;color:var(--ink)}
+@media(max-width:560px){.tag{display:none}.picked{display:block}.nails{padding-top:26px}}
+</style>
+<section class="stage" aria-label="Choose a nail">
+  <div class="note how">
+    <p class="lab">how it works</p>
+    <p>Cat-eye polish is full of tiny metal flecks. Hold a magnet close and they gather into one line of light.</p>
+    <p>Here your cursor is the magnet, and each nail is a little part of me. Tap one to open it.</p>
+    <p class="hint">Hover over the card to pick up the magnet. On a phone, drag your finger across it.</p>
+  </div>
+
+  <div class="card" id="card">
+    <div class="top"><span>neja.si</span><span>cat-eye · five colours</span></div>
+    <div class="nails" role="tablist" aria-label="Parts of Neja" id="nails"></div>
+    <p class="picked" id="picked" aria-hidden="true"></p>
+    <div class="bot"><span>Move closer to catch the light.</span><span>Tap a nail to open it</span></div>
+  </div>
+</section>
+
+<style>
+.panels{margin-top:48px}
+.panel{background:var(--paper);color:var(--ink);padding:clamp(24px,4vw,44px);padding-top:calc(clamp(24px,4vw,44px) + 18px);box-shadow:4px 10px 22px rgba(0,0,0,.45);position:relative;transform:rotate(var(--tilt,-.4deg));animation:rise .45s ease both}
+.panel[hidden]{display:none}
+@keyframes rise{from{opacity:0;transform:translateY(14px) rotate(var(--tilt,-.4deg))}}
+.panel::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--c)}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 20px;margin-bottom:18px}
+.ph .lab{color:var(--soft);font-size:12px}
+h2{margin:0;font:500 italic clamp(38px,5.5vw,56px)/1.05 'Cormorant Garamond',serif}
+h3{margin:0 0 6px;font-weight:600;font-size:24px;line-height:1.15}
+.cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 48px}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+.panel p{margin:0 0 14px;max-width:62ch}
+.big{font-size:22px;line-height:1.45}
+.side{border-left:2px dashed #948e9c;padding-left:26px}
+@media(max-width:760px){.side{border-left:0;padding-left:0;border-top:2px dashed #948e9c;padding-top:20px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 0}
+.chips li{padding:4px 12px;border:1px solid #c9b9a2;font-size:17px;background:#fffaf0}
+.stitch{list-style:none;padding:0;margin:6px 0 0}
+.stitch li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed #d3c4ad}
+.stitch li:last-child{border-bottom:0}
+.stitch li::before{content:"✦";position:absolute;left:4px;top:8px;color:var(--tyr);font-size:16px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;background:var(--ink);color:var(--paper);font-size:13px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;box-shadow:2px 3px 0 rgba(0,0,0,.3);margin-top:8px}
+.btn:hover{background:var(--tyr)}
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:22px}
+.proj{background:#fffaf0;border:1px solid #dccdb6;padding:18px 20px 16px;display:flex;flex-direction:column;gap:4px;box-shadow:2px 4px 0 rgba(42,31,26,.08)}
+.proj:nth-child(odd){transform:rotate(-.6deg)}.proj:nth-child(even){transform:rotate(.5deg)}
+.proj .st{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+.proj .st svg{flex:none}
+.proj p{font-size:17px;margin:0}
+.proj a{font-style:italic;font-size:17px;margin-top:auto;padding-top:6px}
+.stamps{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 6px}
+.stamp{padding:10px 14px;border:2px dashed currentColor;border-radius:6px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;line-height:1.2;text-align:center;opacity:.85}
+.stamp small{display:block;font-style:italic;text-transform:none;letter-spacing:.04em;font-size:14px}
+.stamp:nth-child(3n){transform:rotate(-5deg)}.stamp:nth-child(3n+1){transform:rotate(3deg)}.stamp:nth-child(3n+2){transform:rotate(-2deg)}
+.links{display:grid;gap:0;margin-top:8px}
+.links a{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px dashed #c9b9a2;text-decoration:none;font-size:22px}
+.links a span{font-style:italic;color:var(--soft);font-size:18px}
+.links a:hover{color:var(--tyr)}
+</style>
+<main class="panels" id="panels">
+
+<section class="panel" id="p1" role="tabpanel" aria-labelledby="t1" style="--c:var(--peri);--tilt:-.4deg">
+  <div class="ph"><h2>The day job</h2><span class="lab">no. 1 · periwinkle · #8F97D6</span></div>
+  <div class="cols">
+    <div>
+      <p class="big">I'm a product software engineer at Auros (previously UserTesting), helping build the panel behind usability testing: the real people who tell companies whether their product actually makes sense.</p>
+      <p>My corner of it is the bit you feel rather than see. Accessibility, layouts that adapt to whatever screen you're on, and interfaces that feel obvious the first time you use them. I like the moment a fiddly flow becomes something nobody has to think about.</p>
+    </div>
+    <div class="side">
+      <h3>What I work with</h3>
+      <ul class="chips" id="tech"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="p2" role="tabpanel" aria-labelledby="t2" style="--c:var(--char);--tilt:.4deg" hidden>
+  <div class="ph"><h2>Freelance</h2><span class="lab">no. 2 · chartreuse · #BBBE0D</span></div>
+  <div class="cols">
+    <div>
+      <p class="big">I love experimenting and building things, and I'm just as happy rolling up my sleeves in a codebase that already exists.</p>
+      <p>Maybe you've got an idea that needs a first working version. Maybe your site works but nobody dares touch it anymore. Either way, tell me roughly what you're thinking. Half-formed is fine: that's usually where the good ones start, and we'll find a way to work together.</p>
+      <a class="btn" href="mailto:hiya@neja.si?subject=An%20idea%20for%20you">Tell me your idea</a>
+      <p style="font-style:italic;color:var(--soft);font-size:17px;margin-top:10px">or write to hiya@neja.si</p>
+    </div>
+    <div class="side">
+      <h3>Good fits</h3>
+      <ul class="stitch">
+        <li>New builds, prototypes and web apps</li>
+        <li>Looking after, tidying and modernising existing codebases</li>
+        <li>Making sites accessible and properly responsive</li>
+        <li>Little sites for people, events and communities</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="p3" role="tabpanel" aria-labelledby="t3" style="--c:var(--tyr);--tilt:-.3deg" hidden>
+  <div class="ph"><h2>Things I'm making</h2><span class="lab">no. 3 · tyrian purple · #66023C</span></div>
+  <p class="big">Side projects are where I get to play: real products for real people, usually starting with my friends, each one built properly from idea to launch.</p>
+  <div class="projects" id="projects"></div>
+</section>
+
+<section class="panel" id="p4" role="tabpanel" aria-labelledby="t4" style="--c:var(--butter);--tilt:.5deg" hidden>
+  <div class="ph"><h2>Elsewhere</h2><span class="lab">no. 4 · butter cream · #F1E6C8</span></div>
+  <div class="cols">
+    <div>
+      <p class="big">Slovenian, living in Edinburgh, happiest somewhere I've never been with a question I can't answer yet.</p>
+      <p>I travel solo and plan trips around food, coffee, history and whatever I'm curious about that month. Lately that means practising my Spanish out loud and digging through market stalls for vintage silver.</p>
+      <div class="stamps" id="stamps" aria-label="Places I've been"></div>
+    </div>
+    <div class="side">
+      <h3>Notes and Nightcaps</h3>
+      <p>Curiosity is better with company. Every so often I gather a group for a talk, lecture or exhibition somewhere in Edinburgh, and afterwards we carry the questions to the pub. No expertise needed, only the itch to know more.</p><p style="font-style:italic;color:var(--soft)">Our motto: I'd like to know.</p>
+      <h3 style="margin-top:18px">@nejawonders</h3>
+      <p>Where I post the travel, the photos and the curious questions.</p>
+      <a href="https://www.instagram.com/nejawonders/">Follow along on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="p5" role="tabpanel" aria-labelledby="t5" style="--c:var(--esp);--tilt:-.5deg" hidden>
+  <div class="ph"><h2>Say hiya</h2><span class="lab">no. 5 · espresso brown · #3C2A21</span></div>
+  <div class="cols">
+    <p class="big">A project, a question, a city I should visit, a talk you think I'd like? Send it my way.</p>
+    <div class="links">
+      <a href="mailto:hiya@neja.si">Email <span>hiya@neja.si</span></a>
+      <a href="https://www.linkedin.com/in/neja-cesnik/">LinkedIn <span>neja-cesnik</span></a>
+      <a href="https://www.instagram.com/nejawonders/">Instagram <span>@nejawonders</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer nav{display:flex;flex-wrap:wrap;gap:4px 22px}footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:56px;padding-top:18px;border-top:1px solid rgba(241,230,200,.3);font-style:italic;color:#e0d3c0;font-size:17px}
+.magnet{position:fixed;left:0;top:0;width:34px;height:34px;pointer-events:none;z-index:5;opacity:0;transition:opacity .3s;filter:drop-shadow(0 3px 4px rgba(0,0,0,.4))}
+@media(hover:hover){.magnet.on{opacity:1}}
+</style>
+<footer><span>Neja Cesnik · neja.si</span><nav aria-label="Elsewhere online"><a href="https://www.linkedin.com/in/neja-cesnik/">LinkedIn</a><a href="https://www.instagram.com/nejawonders/">Instagram</a><a href="mailto:hiya@neja.si">hiya@neja.si</a></nav></footer>
+</div>
+<svg class="magnet" id="magnet" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 6h8v14a4 4 0 0 0 8 0V6h8v14a12 12 0 0 1-24 0z" fill="#66023C" stroke="#f1e6c8" stroke-width="1.4"/><path d="M8 6h8v6H8zM24 6h8v6h-8z" fill="#c9ccd8"/></svg>
+
+<script>
+{
+const N=[
+ {id:1,key:'work',name:'Periwinkle',what:'the day job',c:'#8F97D6',deep:'#5c64a6',shine:'#eef0ff',r:-9,y:14},
+ {id:2,key:'freelance',name:'Chartreuse',what:'freelance',c:'#BBBE0D',deep:'#7d7f05',shine:'#fbffc2',r:-4.5,y:4},
+ {id:3,key:'making',name:'Tyrian purple',what:'making',c:'#66023C',deep:'#33001d',shine:'#ff8fc9',r:0,y:0},
+ {id:4,key:'elsewhere',name:'Butter cream',what:'elsewhere',c:'#F1E6C8',deep:'#c4b083',shine:'#ffffff',r:4.5,y:4},
+ {id:5,key:'hello',name:'Espresso',what:'say hiya',c:'#3C2A21',deep:'#1c120d',shine:'#e9b07a',r:9,y:14}
+];
+const star='<svg viewBox="0 0 24 24"><defs><linearGradient id="sv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f5fa"/><stop offset=".5" stop-color="#a9adbd"/><stop offset="1" stop-color="#e3e5ee"/></linearGradient></defs><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="url(#sv)" stroke="#8d90a0" stroke-width=".6"/></svg>';
+const box=document.getElementById('nails');
+box.innerHTML=N.map(n=>`<div class="slot" style="margin-bottom:${n.y}px"><button class="nail" role="tab" id="t${n.id}" aria-controls="p${n.id}" aria-selected="false" tabindex="-1" style="--c:${n.c};--deep:${n.deep};--shine:${n.shine};--r:${n.r}deg" aria-label="No. ${n.id}, ${n.name}: ${n.what}"><span class="polish"></span><span class="fleck"></span><span class="eye"></span><span class="core"></span><span class="gloss"></span><span class="charm">${star}</span></button><div class="tag" aria-hidden="true"><span class="no">no. ${n.id}</span><b>${n.name}</b><i>${n.what}</i></div></div>`).join('');
+
+document.getElementById('tech').innerHTML=['JavaScript','TypeScript','React','Node.js','MySQL','MongoDB','Docker','Kubernetes','AWS','REST APIs','GraphQL'].map(t=>`<li>${t}</li>`).join('');
+
+const live='<svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z" fill="#b4b8c8" stroke="#7d8092" stroke-width=".8"/></svg>';
+const wip='<svg width="14" height="14" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#66023C" stroke-width="2.4" stroke-dasharray="4 3"/></svg>';
+document.getElementById('projects').innerHTML=[
+ {t:'The Long Nights',s:'live',d:'A slow-season reading napkin for a few friends. Each square names a kind of book; finish a row and it gets stitched over in silver.',u:'https://reading.neja.si',l:'reading.neja.si'},
+ {t:'Edinout',s:'live',d:'A local community directory for Edinburgh, so people can find the groups and spaces around them.',u:'https://edinout.co.uk',l:'edinout.co.uk'},
+ {t:'Swoonlist',s:'stitching',d:'Release dates and trailer alerts for the shows and films my friends and I are counting down to, shared on one list.',u:'https://swoonlist.neja.si',l:'swoonlist.neja.si'},
+ {t:'Mi cuaderno de español',s:'stitching',d:'A self-made Spanish notebook for practising out loud between classes, built around the verbs I actually need.'},
+ {t:'Nudge',s:'stitching',d:'A string round your finger for iPhone. A calm reminder app with two lists: things to do once, and things that come round again.'}
+].map(p=>`<article class="proj"><span class="st">${p.s==='live'?live:wip}${p.s==='live'?'live':'in progress'}</span><h3>${p.t}</h3><p>${p.d}</p>${p.u?`<a href="${p.u}">${p.l}</a>`:''}</article>`).join('');
+
+const inks=['#66023C','#4c55a0','#6e6a08','#3C2A21','#8a2a5e'];let prevInk='';
+document.getElementById('stamps').innerHTML=[['Edinburgh','home'],['Mexico City','museums & tacos'],['Puebla','talavera tiles'],['Taxco','silver'],['San Cristóbal','coffee & cobblestones'],['Palenque','jungle ruins'],['Mérida','markets'],['Bacalar','turquoise lagoon']].map(([p,s])=>{let c;do{c=inks[Math.floor(Math.random()*inks.length)]}while(c===prevInk);prevInk=c;return `<span class="stamp" style="color:${c}">${p}<small>${s}</small></span>`}).join('');
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tabs=[...document.querySelectorAll('.nail')];
+const panels=N.map(n=>document.getElementById('p'+n.id));
+function select(i,focus){
+  tabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});
+  panels.forEach((p,j)=>p.hidden=j!==i);
+  document.getElementById('picked').innerHTML=`no. ${N[i].id} · <b>${N[i].name}</b> · ${N[i].what}`;
+  if(focus)tabs[i].focus();
+  try{history.replaceState(null,'','#'+N[i].key)}catch(e){}
+}
+tabs.forEach((t,i)=>{
+  t.addEventListener('click',()=>{select(i);if(matchMedia('(max-width:860px)').matches){const p=panels[i].getBoundingClientRect();if(p.top>innerHeight*.6)panels[i].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}});
+  t.addEventListener('keydown',e=>{
+    let k={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];
+    if(k){e.preventDefault();select((i+k+5)%5,true)}
+    if(e.key==='Home'){e.preventDefault();select(0,true)}
+    if(e.key==='End'){e.preventDefault();select(4,true)}
+  });
+});
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{select(+b.dataset.go-1);document.getElementById('panels').scrollIntoView({behavior:'smooth'})}));
+const fromHash=()=>{const i=N.findIndex(n=>'#'+n.key===location.hash);select(i<0?0:i)};
+fromHash();
+addEventListener('hashchange',fromHash);
+
+/* the magnet */
+const card=document.getElementById('card'),mag=document.getElementById('magnet');
+let mx=-9999,my=-9999,inside=false;
+const st=tabs.map(()=>({a:30,p:60,bw:22,o:.5}));
+card.addEventListener('pointermove',e=>{
+  mx=e.clientX;my=e.clientY;inside=true;
+  mag.style.transform=`translate(${mx+14}px,${my+10}px) rotate(-20deg)`;
+  mag.classList.toggle('on',e.pointerType==='mouse');
+},{passive:true});
+const leave=()=>{inside=false;mag.classList.remove('on')};
+card.addEventListener('pointerleave',leave);
+card.addEventListener('pointercancel',leave);
+addEventListener('scroll',()=>{if(inside){const r=card.getBoundingClientRect();if(mx<r.left||mx>r.right||my<r.top||my>r.bottom)leave()}},{passive:true});
+const lerp=(a,b,t)=>a+(b-a)*t;
+function frame(t){
+  tabs.forEach((n,i)=>{
+    const s=st[i];
+    if(!inside){
+      /* resting: a soft, still line of light */
+      let diff=((30-s.a+540)%360)-180;
+      s.a+=diff*.06;s.p=lerp(s.p,58,.06);s.bw=lerp(s.bw,24,.06);s.o=lerp(s.o,.42,.06);
+      n.style.setProperty('--a',s.a.toFixed(1)+'deg');
+      n.style.setProperty('--p',s.p.toFixed(1)+'%');
+      n.style.setProperty('--bw',s.bw.toFixed(1)+'%');
+      n.style.setProperty('--o',s.o.toFixed(2));
+      return;
+    }
+    const px=mx,py=my;
+    const r=n.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+    const dx=px-cx,dy=py-cy,d=Math.hypot(dx,dy);
+    let pr=Math.min(1,Math.max(0,1-d/520));pr=pr*pr*(3-2*pr);
+    const ta=Math.atan2(dx,-dy)*180/Math.PI-N[i].r;
+    let diff=((ta-s.a+540)%360)-180;
+    s.a+=diff*.12;
+    s.p=lerp(s.p,50+30*pr,.1);
+    s.bw=lerp(s.bw,26-14*pr,.1);
+    s.o=lerp(s.o,.32+.68*pr,.1);
+    n.style.setProperty('--a',s.a.toFixed(1)+'deg');
+    n.style.setProperty('--p',s.p.toFixed(1)+'%');
+    n.style.setProperty('--bw',s.bw.toFixed(1)+'%');
+    n.style.setProperty('--o',s.o.toFixed(2));
+  });
+  requestAnimationFrame(frame);
+}
+if(!reduce)requestAnimationFrame(frame);
+}
+</script>
+</body>
 </html>
