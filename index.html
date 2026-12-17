@@ -115,9 +115,12 @@ h1{margin:0;font:400 clamp(84px,14vw,150px)/1 'Pinyon Script',cursive;color:var(
 
 <style>
 .panels{margin-top:48px}
-.panel{background:var(--paper);color:var(--ink);padding:clamp(24px,4vw,44px);padding-top:calc(clamp(24px,4vw,44px) + 18px);box-shadow:4px 10px 22px rgba(0,0,0,.45);position:relative;transform:rotate(var(--tilt,-.4deg));animation:rise .45s ease both}
+.panel{background:var(--paper);color:var(--ink);padding:clamp(24px,4vw,44px);padding-top:calc(clamp(24px,4vw,44px) + 18px);box-shadow:4px 10px 22px rgba(0,0,0,.45);position:relative;transform:rotate(var(--tilt,-.4deg));transition:opacity .45s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.panels{position:relative;transition:height .55s cubic-bezier(.4,0,.2,1)}
+.panel.abs{position:absolute;top:0;left:0;right:0}
+.panel.pre{opacity:0;transform:translateY(18px) rotate(calc(var(--tilt,-.4deg) + 1.2deg))}
+.panel.out{opacity:0;transform:translateY(-10px) rotate(calc(var(--tilt,-.4deg) - .8deg));pointer-events:none}
 .panel[hidden]{display:none}
-@keyframes rise{from{opacity:0;transform:translateY(14px) rotate(var(--tilt,-.4deg))}}
 .panel::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--c)}
 .ph{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 20px;margin-bottom:18px}
 .ph .lab{color:var(--soft);font-size:12px}
@@ -267,9 +270,27 @@ document.getElementById('stamps').innerHTML=[['Edinburgh','home'],['Mexico City'
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const tabs=[...document.querySelectorAll('.nail')];
 const panels=N.map(n=>document.getElementById('p'+n.id));
+const pbox=document.getElementById('panels');
+let cur=-1,timer;
+function swap(i){
+  const to=panels[i],from=cur>=0?panels[cur]:null;
+  clearTimeout(timer);
+  panels.forEach(p=>{if(p!==to&&p!==from){p.hidden=true;p.classList.remove('out','pre','abs')}});
+  if(!from||from===to||reduce){
+    panels.forEach((p,j)=>{p.hidden=j!==i;p.classList.remove('out','pre','abs')});
+    pbox.style.height='';cur=i;return;
+  }
+  pbox.style.height=pbox.offsetHeight+'px';
+  from.classList.remove('pre');from.classList.add('abs');
+  to.hidden=false;to.classList.remove('out');to.classList.add('abs','pre');
+  const h=to.offsetHeight;
+  requestAnimationFrame(()=>{from.classList.add('out');to.classList.remove('pre');pbox.style.height=h+'px'});
+  timer=setTimeout(()=>{from.hidden=true;from.classList.remove('out','abs');to.classList.remove('abs');pbox.style.height=''},650);
+  cur=i;
+}
 function select(i,focus){
   tabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});
-  panels.forEach((p,j)=>p.hidden=j!==i);
+  swap(i);
   document.getElementById('picked').innerHTML=`no. ${N[i].id} · <b>${N[i].name}</b> · ${N[i].what}`;
   if(focus)tabs[i].focus();
   try{history.replaceState(null,'','#'+N[i].key)}catch(e){}
