@@ -65,7 +65,9 @@ h1{margin:0;font:400 clamp(84px,14vw,150px)/1 'Pinyon Script',cursive;color:var(
 .how{transform:rotate(-1.4deg)}
 .how p{margin:0 0 12px}
 .how .lab{color:var(--soft);font-size:12px}
-.how .hint{font-style:italic;color:var(--soft);font-size:17px;margin:0}
+.how .hint{font-style:italic;color:var(--soft);font-size:18px;margin:0}
+.how .big-note{font-size:26px;line-height:1.2;font-style:italic;font-weight:500}
+@media(min-width:861px){.how{align-self:center}}
 
 .card{position:relative;background:var(--grain),var(--paper);color:var(--ink);padding:26px 28px 22px;transform:rotate(.6deg);filter:drop-shadow(4px 10px 16px rgba(0,0,0,.45));
   -webkit-mask:radial-gradient(circle 9px at 50% 0,#0000 98%,#000) 50% 0/26px 100% repeat-x;mask:radial-gradient(circle 9px at 50% 0,#0000 98%,#000) 50% 0/26px 100% repeat-x}
@@ -99,17 +101,16 @@ h1{margin:0;font:400 clamp(84px,14vw,150px)/1 'Pinyon Script',cursive;color:var(
 </style>
 <section class="stage" aria-label="Choose a nail">
   <div class="note how">
-    <p class="lab">how it works</p>
-    <p>Cat-eye polish is full of tiny metal flecks. Hold a magnet close and they gather into one line of light.</p>
-    <p>Here your cursor is the magnet, and each nail is a little part of me. Tap one to open it.</p>
-    <p class="hint">Hover over the card to pick up the magnet. On a phone, drag your finger across it.</p>
+    <p class="lab">a little secret</p>
+    <p class="big-note">Cat-eye polish hides a trick.</p>
+    <p class="hint">Each nail is a part of me.</p>
   </div>
 
   <div class="card" id="card">
-    <div class="top"><span>neja.si</span><span>cat-eye · five colours</span></div>
+    <div class="top"><span>cat-eye</span><span>five colours</span></div>
     <div class="nails" role="tablist" aria-label="Parts of Neja" id="nails"></div>
     <p class="picked" id="picked" aria-hidden="true"></p>
-    <div class="bot"><span>Move closer to catch the light.</span><span>Tap a nail to open it</span></div>
+    <div class="bot"><span>neja.si</span><span>go on, pick one</span></div>
   </div>
 </section>
 
