@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Pinyon+Script&display=swap">
 <style>
-:root{color-scheme:dark;--peri:#8F97D6;--char:#BBBE0D;--tyr:#66023C;--butter:#F1E6C8;--esp:#3C2A21;--paper:#f6efdf;--ink:#2a1f1a;--soft:#5a4a40;--light:#f7f0e4;--silver:#c9ccd8}
+:root{color-scheme:dark;--peri:#8F97D6;--char:#BBBE0D;--tyr:#66023C;--butter:#F1E6C8;--esp:#3C2A21;--paper:#f6efdf;--ink:#2a1f1a;--soft:#5a4a40;--light:#f7f0e4;--silver:#c9ccd8;--tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.03 .18' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .7 -.36'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .26 0 0 0 0 .16 0 0 0 .6 -.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='h'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5' numOctaves='1' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .14 0 0 0 14 -11.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23h)'/%3E%3C/svg%3E")}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px}
 html{background:#2a1d18}
@@ -40,9 +40,8 @@ header .eyebrow{color:#e9ec7a}
 h1{margin:0;font:400 clamp(84px,14vw,150px)/1 'Pinyon Script',cursive;color:var(--light);text-shadow:0 2px 18px rgba(0,0,0,.25)}
 .sub{margin:4px 0 0;font-style:italic;font-size:21px;color:#e8dccb;letter-spacing:.03em}
 .hello{background:none;border:0;padding:0;cursor:pointer;transform:rotate(-3deg);transition:transform .3s;filter:drop-shadow(3px 5px 6px rgba(0,0,0,.4))}
-.hello span{position:relative;display:inline-flex;align-items:center;gap:5px;min-height:52px;padding:0 18px 0 38px;background:var(--butter);color:var(--ink);font:italic 500 22px/1 'Cormorant Garamond',serif;clip-path:polygon(18px 0,100% 0,100% 100%,18px 100%,0 50%)}
+.hello span{position:relative;display:inline-flex;align-items:center;gap:5px;min-height:52px;padding:0 22px 0 38px;background:var(--butter);color:var(--ink);font:italic 500 22px/1 'Cormorant Garamond',serif;clip-path:polygon(18px 0,100% 0,100% 100%,18px 100%,0 50%)}
 .hello span::before{content:"";position:absolute;left:16px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:#3a1430;box-shadow:inset 0 1px 2px rgba(0,0,0,.6)}
-.hello span::after{content:"✦";font-style:normal;font-size:17px;color:var(--char);text-shadow:0 0 1px rgba(60,42,33,.45)}
 .avail{display:inline-flex;align-items:center;gap:8px;margin-top:14px;min-height:44px;padding:0;background:none;border:0;color:#e9ec7a;font:italic 19px/1 'Cormorant Garamond',serif;cursor:pointer;text-decoration:underline;text-decoration-color:rgba(233,236,122,.4);text-underline-offset:6px}
 .avail:hover{text-decoration-color:currentColor}
 .hello:hover{transform:rotate(0) translateY(-2px)}
@@ -52,7 +51,7 @@ h1{margin:0;font:400 clamp(84px,14vw,150px)/1 'Pinyon Script',cursive;color:var(
   <div>
     <p class="lab eyebrow" style="margin:0">Edinburgh-based, curiosity-led</p>
     <h1>Neja</h1>
-    <p class="sub">product software engineer · building the things I wish existed · travelling for curiosity</p>
+    <p class="sub">product software engineer · building the things i wish existed</p>
     <button class="avail" type="button" data-go="2">✦ Available for freelance projects</button>
   </div>
   <button class="hello" type="button" data-go="5"><span>Say hiya</span></button>
@@ -61,14 +60,14 @@ h1{margin:0;font:400 clamp(84px,14vw,150px)/1 'Pinyon Script',cursive;color:var(
 <style>
 .stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px;align-items:start;margin-top:36px}
 @media(max-width:860px){.stage{grid-template-columns:minmax(0,1fr)}.how{order:2}}
-.note{background:var(--paper);color:var(--ink);padding:26px 28px;box-shadow:3px 8px 18px rgba(0,0,0,.4);position:relative}
+.note{background:var(--tex),var(--paper);color:var(--ink);padding:26px 28px;box-shadow:inset 0 0 46px rgba(120,88,48,.16),3px 8px 18px rgba(0,0,0,.4);position:relative}
 .note::after{content:"";position:absolute;inset:8px;border:1px solid #d9b860;opacity:.55;pointer-events:none}
 .how{transform:rotate(-1.4deg)}
 .how p{margin:0 0 12px}
 .how .lab{color:var(--soft);font-size:12px}
 .how .hint{font-style:italic;color:var(--soft);font-size:17px;margin:0}
 
-.card{position:relative;background:var(--paper);color:var(--ink);padding:26px 28px 22px;transform:rotate(.6deg);filter:drop-shadow(4px 10px 16px rgba(0,0,0,.45));
+.card{position:relative;background:var(--tex),var(--paper);box-shadow:inset 0 0 46px rgba(120,88,48,.16);color:var(--ink);padding:26px 28px 22px;transform:rotate(.6deg);filter:drop-shadow(4px 10px 16px rgba(0,0,0,.45));
   -webkit-mask:radial-gradient(circle 9px at 50% 0,#0000 98%,#000) 50% 0/26px 100% repeat-x;mask:radial-gradient(circle 9px at 50% 0,#0000 98%,#000) 50% 0/26px 100% repeat-x}
 .card .top,.card .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;color:var(--soft);font-size:12px;letter-spacing:.22em;text-transform:uppercase;padding-top:10px}
 .card .bot{text-transform:none;letter-spacing:.02em;font-style:italic;font-size:16px;padding-top:4px;border-top:1px dashed #b8a993;margin-top:6px}
@@ -116,7 +115,7 @@ h1{margin:0;font:400 clamp(84px,14vw,150px)/1 'Pinyon Script',cursive;color:var(
 
 <style>
 .panels{margin-top:48px}
-.panel{background:var(--paper);color:var(--ink);padding:clamp(24px,4vw,44px);padding-top:calc(clamp(24px,4vw,44px) + 18px);box-shadow:4px 10px 22px rgba(0,0,0,.45);position:relative;transform:rotate(var(--tilt,-.4deg));animation:rise .45s ease both}
+.panel{background:var(--tex),var(--paper);color:var(--ink);padding:clamp(24px,4vw,44px);padding-top:calc(clamp(24px,4vw,44px) + 18px);box-shadow:inset 0 0 46px rgba(120,88,48,.16),4px 10px 22px rgba(0,0,0,.45);position:relative;transform:rotate(var(--tilt,-.4deg));animation:rise .45s ease both}
 .panel[hidden]{display:none}
 @keyframes rise{from{opacity:0;transform:translateY(14px) rotate(var(--tilt,-.4deg))}}
 .panel::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--c)}
@@ -131,7 +130,7 @@ h3{margin:0 0 6px;font-weight:600;font-size:24px;line-height:1.15}
 .side{border-left:2px dashed #948e9c;padding-left:26px}
 @media(max-width:760px){.side{border-left:0;padding-left:0;border-top:2px dashed #948e9c;padding-top:20px}}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 0}
-.chips li{padding:4px 12px;border:1px solid #c9b9a2;font-size:17px;background:#fffaf0}
+.chips li{padding:4px 12px;border:1px solid #c9b9a2;font-size:17px;background:var(--tex),#fffaf0}
 .stitch{list-style:none;padding:0;margin:6px 0 0}
 .stitch li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed #d3c4ad}
 .stitch li:last-child{border-bottom:0}
@@ -139,7 +138,7 @@ h3{margin:0 0 6px;font-weight:600;font-size:24px;line-height:1.15}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;background:var(--ink);color:var(--paper);font-size:13px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;box-shadow:2px 3px 0 rgba(0,0,0,.3);margin-top:8px}
 .btn:hover{background:var(--tyr)}
 .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:22px}
-.proj{background:#fffaf0;border:1px solid #dccdb6;padding:18px 20px 16px;display:flex;flex-direction:column;gap:4px;box-shadow:2px 4px 0 rgba(42,31,26,.08)}
+.proj{background:var(--tex),#fffaf0;border:1px solid #dccdb6;padding:18px 20px 16px;display:flex;flex-direction:column;gap:4px;box-shadow:inset 0 0 22px rgba(120,88,48,.1),2px 4px 0 rgba(42,31,26,.08)}
 .proj:nth-child(odd){transform:rotate(-.6deg)}.proj:nth-child(even){transform:rotate(.5deg)}
 .proj .st{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
 .proj .st svg{flex:none}
