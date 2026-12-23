@@ -1,6 +1,6 @@
 # neja.si
 
-Neja Česnik's personal website. One static page: `index.html` (HTML, CSS and JS in one file, no build step). `og-image.png` is the link-preview image and must be served at https://neja.si/og-image.png. Deploy by pushing `main` (remote: git@github.com:neces/neja.git).
+Neja Česnik's personal website. One static page: `index.html` (HTML, CSS and JS in one file, no build step), plus `404.html`. `og-image.png` is the link-preview image and must be served at https://neja.si/og-image.png. Deploy by pushing `main` (remote: git@github.com:neces/neja.git).
 
 ## Concept
 Five cat-eye nails, one per colour. Each nail is a chapter (tab) of the site. The cursor is a magnet: only while it's over the nail card, a small horseshoe magnet follows it and the shimmer line on each nail slides toward it, like real cat-eye polish. Off the card, the nails rest with a still line of light. These are Neja's real nails, not press-ons: never use "press-on" wording.
@@ -42,3 +42,4 @@ Switching chapters crossfades: the old card fades and lifts out, the new one dri
 - Panels: `<section class="panel" id="p1">` to `p5`; the URL hash (#work, #freelance, #making, #elsewhere, #hello) opens one
 - On phones the per-nail labels hide and a single caption (`#picked`) shows the selected nail; tapping a nail scrolls to its card
 - Magnet effect: the `frame()` loop at the end of the script; CSS custom properties --a, --p, --bw, --o drive the `.eye` and `.core` layers
+- 404 page: `404.html`, served by Vercel for unknown URLs. A bare, unpainted nail on the note, and the five nails as links to `/#work` etc. It is standalone, so changes to the nails, magnet or footer in index.html need copying over
